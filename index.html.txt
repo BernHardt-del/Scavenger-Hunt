@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bernhardt Welcome Scavenger Hunt 🎉</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex flex-col items-center p-6 min-h-screen">
+
+  <h1 class="text-3xl font-bold text-blue-700 mb-6 text-center">🎉 Bernhardt College Welcome Scavenger Hunt 🎉</h1>
+
+  <!-- Instructions -->
+  <div class="bg-white p-6 rounded-lg shadow-md w-full max-w-2xl mb-6">
+    <h2 class="text-xl font-semibold mb-4">How to Play</h2>
+    <ol class="list-decimal pl-5 space-y-2">
+      <li>Complete each task listed below.</li>
+      <li>Click <b>Submit Proof</b> → A Google Form will open.</li>
+      <li>Upload your photo/video proof there.</li>
+      <li>Seniors will verify your submissions ✅</li>
+    </ol>
+  </div>
+
+  <!-- Task List -->
+  <div class="w-full max-w-2xl bg-white p-6 rounded-lg shadow-md space-y-6">
+    <h2 class="text-2xl font-bold mb-4">Your Tasks</h2>
+
+    <!-- Task 1 -->
+    <div class="p-4 border rounded-lg shadow-sm">
+      <p class="text-lg font-medium">📸 Take a selfie with a senior</p>
+      <a href="https://forms.gle/MkrLPW2HzZahdodu8" target="_blank" class="bg-green-600 text-white px-3 py-1 mt-2 inline-block rounded hover:bg-green-700">Submit Proof</a>
+    </div>
+
+    <!-- Task 2 -->
+    <div class="p-4 border rounded-lg shadow-sm">
+      <p class="text-lg font-medium">🏫 Take a photo of the college logo</p>
+      <a href="https://forms.gle/MkrLPW2HzZahdodu8" target="_blank" class="bg-green-600 text-white px-3 py-1 mt-2 inline-block rounded hover:bg-green-700">Submit Proof</a>
+    </div>
+
+    <!-- Task 3 -->
+    <div class="p-4 border rounded-lg shadow-sm">
+      <p class="text-lg font-medium">😂 Record a 5-second funny video</p>
+      <a href="https://forms.gle/MkrLPW2HzZahdodu8" target="_blank" class="bg-green-600 text-white px-3 py-1 mt-2 inline-block rounded hover:bg-green-700">Submit Proof</a>
+    </div>
+
+    <!-- Task 4 -->
+    <div class="p-4 border rounded-lg shadow-sm">
+      <p class="text-lg font-medium">✍️ Collect 2 seniors’ signatures</p>
+      <a href="https://forms.gle/MkrLPW2HzZahdodu8" target="_blank" class="bg-green-600 text-white px-3 py-1 mt-2 inline-block rounded hover:bg-green-700">Submit Proof</a>
+    </div>
+
+    <!-- Task 5 -->
+    <div class="p-4 border rounded-lg shadow-sm">
+      <p class="text-lg font-medium">👯 Group photo with 5 classmates</p>
+      <a href="https://forms.gle/MkrLPW2HzZahdodu8" target="_blank" class="bg-green-600 text-white px-3 py-1 mt-2 inline-block rounded hover:bg-green-700">Submit Proof</a>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="mt-8 text-gray-600 text-sm">
+    Hosted for free using GitHub Pages / Netlify. All proofs collected via Google Forms.
+  </footer>
+
+</body>
+</html>
